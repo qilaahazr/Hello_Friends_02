@@ -1,2 +1,2 @@
 # Hello_Friends_02
-this is code : VlVkNGFXRkhOSFJOYWtGNVRuZHZQUW89Cg==
+this is secret : VlVkNGFXRkhOSFJOYWtGNVRuZHZQUW89Cg==
